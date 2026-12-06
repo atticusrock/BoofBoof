@@ -1,10 +1,15 @@
-# Boof Boof 1.2.0
+# Boof Boof 1.3.3
 
-- Copy several files in Finder to save them as one entry. Restore the whole selection from the menu bar or Quick Switcher. Each group can hold up to 20 files and 100 MiB.
-- Combine search with filters for text, links, images, files, and pinned entries. Search matches individual filenames in a group.
-- Pause capture for 5, 15, or 60 minutes. The menu shows when capture will resume. Resume manually at any time.
-- Boof Boof checks stored attachments before replacing clipboard contents. If a saved attachment is missing or damaged, the entry stays visible and the clipboard retains its contents.
+Changes since 1.2.0
 
-Universal build (14) for Intel and Apple Silicon on macOS 13 or later. To update, quit Boof Boof, open the DMG, drag Boof Boof into Applications, and choose **Replace**. The app reads existing history and preferences. Group entries require version 1.2.0 or later.
+- Mark any clipboard entry as a favorite with a gold star. Favorites stay in chronological order. Use the star filter to see them together. Existing pins become favorites automatically and keep their protection from ordinary history cleanup.
+- Give text, links, images, files, or file groups an optional name. Click **+ Name** beside the type or click an existing name to edit it. Return, Tab, or clicking away saves the edit. Escape cancels it. Clear the field to remove the name.
+- Search by any part of a name, regardless of case, alongside existing content and filename matches. Combine the search with type and favorites filters. Names appear in history and Quick Switcher. Restoring an entry still copies its original contents.
+- The open history window grows as new items arrive and shrinks when entries are removed. Once it reaches the available screen height, the list scrolls.
+- The **Search history** placeholder disappears as soon as the field gains focus and returns when the empty field loses focus.
 
-This build uses an ad hoc signature. macOS Gatekeeper may show a warning on first launch because the build has no Apple notarization.
+**Installation.** Universal build 18 for Intel and Apple Silicon, macOS 13 or later. Quit Boof Boof, open the DMG, drag the app into Applications, and choose **Replace**. Existing history and preferences carry over.
+
+The app is ad hoc signed. This build has no Apple notarization.
+
+**DMG SHA-256** `2f5ba505b7ff14c89dd0ae671f0dfa28dd0eadad1c433b112568d6c5d4728970`

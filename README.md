@@ -4,7 +4,7 @@
 
 > **Free to download. No subscription, account, cloud history, or sync.** Clipboard history stays on this Mac.
 
-[Download Boof Boof](https://github.com/atticusrock/BoofBoof/releases/download/v1.2.0/BoofBoof-1.2.0.dmg) · [Product page](docs/index.html)
+[Download Boof Boof](https://github.com/atticusrock/BoofBoof/releases/download/v1.3.3/BoofBoof-1.3.3.dmg) · [Product page](docs/index.html)
 
 ![Boof Boof app icon](docs/assets/boof-icon.png)
 
@@ -15,11 +15,11 @@
 - The popover grows from one to ten visible history entries, then scrolls.
 - URL cards highlight links: click the URL to open it in your browser, or click elsewhere on the card to copy it.
 - Settings includes an About tab with version and developer email, plus a Launch at Login option.
-- Search text, links, and filenames. Combine search with filters by type and pinned status, then click an entry to restore it.
-- Pin useful entries, remove individual items, clear unpinned entries, or clear all history.
+- Search text, links, filenames, and optional item names. Click **+ Name** beside the type to name an entry. Combine search with filters by type and favorite status, then click an entry to restore it.
+- Star useful entries, remove individual items, clear non-favorite entries, or clear all history.
 - Pause clipboard capture for 5, 15, or 60 minutes, or pause until you resume it manually.
 - Optionally launch Boof Boof when you sign in to your Mac. macOS may ask you to approve it in Login Items.
-- Choose a history limit of 50, 100, 250, or 500 unpinned entries and a retention period of 10, 30, 90, or 365 days, or indefinitely. Pinned entries are excluded from these count and age limits.
+- Choose a history limit of 50, 100, 250, or 500 non-favorite entries and a retention period of 10, 30, 90, or 365 days, or indefinitely. Favorites are excluded from these count and age limits.
 
 ## Quick Switcher
 
@@ -37,7 +37,7 @@ Image limits are **10 MiB per image**, **100 MiB total image storage**, and **40
 
 Copy one or more regular files in Finder to keep local copies under their original names. The history stores each selection as one entry. If any file is unavailable or exceeds a limit, Boof Boof skips the entire selection. Restore the entry and press **Command–V** in Finder or another app that accepts file clipboard items. The original file can be moved or deleted after capture.
 
-The limits are **50 MiB per regular file**, **100 MiB per video**, **20 files and 100 MiB per selection**, and **500 MiB combined** including pinned files. A supported image copied individually from Finder uses the image limits above. Folders and cloud placeholders require a local regular file copy before capture.
+The limits are **50 MiB per regular file**, **100 MiB per video**, **20 files and 100 MiB per selection**, and **500 MiB combined** including favorite files. A supported image copied individually from Finder uses the image limits above. Folders and cloud placeholders require a local regular file copy before capture.
 
 ## Privacy and storage
 
@@ -56,7 +56,7 @@ The limits are **50 MiB per regular file**, **100 MiB per video**, **20 files an
 
 ## Install
 
-1. Download `BoofBoof-1.2.0.dmg` from the [latest GitHub release](https://github.com/atticusrock/BoofBoof/releases/latest).
+1. Download `BoofBoof-1.3.3.dmg` from the [latest GitHub release](https://github.com/atticusrock/BoofBoof/releases/latest).
 2. If Boof Boof is already running, quit it. Open the disk image, drag **BoofBoof.app** into **Applications**, and choose **Replace** if prompted.
 3. Eject the disk image and launch Boof Boof from Applications.
 
@@ -69,7 +69,7 @@ The currently prepared build is ad-hoc signed and has not been notarized by Appl
 - **Language/UI:** Swift, SwiftUI, and AppKit.
 - **Clipboard monitoring:** reads the public `NSPasteboard.general` pasteboard and checks its change count on a 0.75-second timer; reads clipboard contents only after a detected change.
 - **Text size cap:** 1 MiB per item.
-- **History defaults:** 50 unpinned items and 10 days. Both can be changed in Settings.
+- **History defaults:** 50 non-favorite items and 10 days. Both can be changed in Settings.
 - **Image representations:** PNG, JPEG, HEIC, WebP, and TIFF; Finder file copies are read and stored as local image bytes.
 - **No synthetic paste:** selecting an entry restores it to the system clipboard. The app does not send Command-V to another application.
 - **Distribution:** universal `x86_64` + `arm64` `.app` in a compressed `.dmg`.
